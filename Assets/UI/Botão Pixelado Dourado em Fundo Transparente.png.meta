@@ -1,0 +1,2446 @@
+fileFormatVersion: 2
+guid: c4f82aafe91921f34b6e86093c2e4003
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7722532767849205068
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_0"
+  - first:
+      213: -7439402391851192495
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_1"
+  - first:
+      213: 570827230009536346
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_2"
+  - first:
+      213: 616641002708128678
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_3"
+  - first:
+      213: -3927915368245481388
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_4"
+  - first:
+      213: 7924834574577835855
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_5"
+  - first:
+      213: -4300538885939358121
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_6"
+  - first:
+      213: -8883511308487446024
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_7"
+  - first:
+      213: 7472847210572752487
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_8"
+  - first:
+      213: 1609277828293129694
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_9"
+  - first:
+      213: 1757918949334681124
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_10"
+  - first:
+      213: -8783566100259099970
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_11"
+  - first:
+      213: 39420158817623882
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_12"
+  - first:
+      213: 4409841568976014543
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_13"
+  - first:
+      213: 4785480065291937639
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_14"
+  - first:
+      213: 2432209229862169135
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_15"
+  - first:
+      213: -6650619243973418508
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_16"
+  - first:
+      213: -1400221132594217546
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_17"
+  - first:
+      213: 1665781256188941544
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_18"
+  - first:
+      213: 5559789862874635989
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_19"
+  - first:
+      213: -7931866932240613827
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_20"
+  - first:
+      213: -8971926500345387924
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_21"
+  - first:
+      213: -6091654334417197805
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_22"
+  - first:
+      213: 5572208478940432940
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_23"
+  - first:
+      213: -7075377027890382001
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_24"
+  - first:
+      213: 5977862767463068965
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_25"
+  - first:
+      213: -772151189074642884
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_26"
+  - first:
+      213: -3201963135794307846
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_27"
+  - first:
+      213: -2357217996390097039
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_28"
+  - first:
+      213: 1359582225535256558
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_29"
+  - first:
+      213: 362102540180292807
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_30"
+  - first:
+      213: -5935509413094674479
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_31"
+  - first:
+      213: 6834197888894297293
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_32"
+  - first:
+      213: 2453021843182844337
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_33"
+  - first:
+      213: -7505417627169108721
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_34"
+  - first:
+      213: 5125530634065208739
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_35"
+  - first:
+      213: 6134441323779649974
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_36"
+  - first:
+      213: -4683285207645560010
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_37"
+  - first:
+      213: -4298906926415576829
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_38"
+  - first:
+      213: 691912883208011924
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_39"
+  - first:
+      213: -792679471043880908
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_40"
+  - first:
+      213: -1232043892111838497
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_41"
+  - first:
+      213: -1689089307334780595
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_42"
+  - first:
+      213: -7464449182888177771
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_43"
+  - first:
+      213: 2102563436531219135
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_44"
+  - first:
+      213: 4025153579317317112
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_45"
+  - first:
+      213: -3808980673540519952
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_46"
+  - first:
+      213: 5054339942360317998
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_47"
+  - first:
+      213: -8503451259873330005
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_48"
+  - first:
+      213: 7353263826884935105
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_49"
+  - first:
+      213: -6022461406246080670
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_50"
+  - first:
+      213: -8839280446766470687
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_51"
+  - first:
+      213: 5337722734644101351
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_52"
+  - first:
+      213: -8079374523483199840
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_53"
+  - first:
+      213: 807471057477734462
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_54"
+  - first:
+      213: 1363958639619557673
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_55"
+  - first:
+      213: -494327602074586190
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_56"
+  - first:
+      213: 5450155118314665302
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_57"
+  - first:
+      213: 3440516610844259911
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_58"
+  - first:
+      213: 115689507215034675
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_59"
+  - first:
+      213: -5394139212948019048
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_60"
+  - first:
+      213: 6615120059629633219
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_61"
+  - first:
+      213: -7595533846415255644
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_62"
+  - first:
+      213: -3576097019261859758
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_63"
+  - first:
+      213: 8471185163085221388
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_64"
+  - first:
+      213: -6120594093031749117
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_65"
+  - first:
+      213: 923409749660256138
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_66"
+  - first:
+      213: -7016414047978220102
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_67"
+  - first:
+      213: -3572928679528977750
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_68"
+  - first:
+      213: 7120758181072201347
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_69"
+  - first:
+      213: -7891842700024936764
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_70"
+  - first:
+      213: 778929208673667309
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_71"
+  - first:
+      213: -1238069782034305046
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_72"
+  - first:
+      213: 1651952704551634183
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_73"
+  - first:
+      213: -7895992384598495148
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_74"
+  - first:
+      213: -5644978894438639781
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_75"
+  - first:
+      213: -4823946665485045244
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_76"
+  - first:
+      213: -4114979035248900157
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_77"
+  - first:
+      213: 8120373362528603924
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_78"
+  - first:
+      213: 4917553546661384579
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_79"
+  - first:
+      213: 7924408882211492865
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_80"
+  - first:
+      213: 3997104791458170312
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_81"
+  - first:
+      213: -5863238624728391496
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_82"
+  - first:
+      213: -9104426110689475606
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_83"
+  - first:
+      213: -7880421040106655054
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_84"
+  - first:
+      213: 380431464536236680
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_85"
+  - first:
+      213: 8695208207153152867
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_86"
+  - first:
+      213: 3768850699534809033
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_87"
+  - first:
+      213: -4257584841774823524
+    second: "Bot\xE3o Pixelado Dourado em Fundo Transparente_88"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_0"
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 644
+        width: 152
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d47f9f2a2fb2b60800000000000000
+      internalID: 7722532767849205068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_1"
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 649
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15fa484b0fee1c890800000000000000
+      internalID: -7439402391851192495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_2"
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 666
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5fa6d0675cfbe700800000000000000
+      internalID: 570827230009536346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_3"
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 662
+        width: 32
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3db5099bfbe8800800000000000000
+      internalID: 616641002708128678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_4"
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 663
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4503ee798cd3d79c0800000000000000
+      internalID: -3927915368245481388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_5"
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 658
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f1279de0baafd60800000000000000
+      internalID: 7924834574577835855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_6"
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 653
+        width: 61
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75694d02baa6154c0800000000000000
+      internalID: -4300538885939358121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_7"
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 643
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1b073288d67b480800000000000000
+      internalID: -8883511308487446024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_8"
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 659
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76625f6f1f2e4b760800000000000000
+      internalID: 7472847210572752487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_9"
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 671
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5f25498ad455610800000000000000
+      internalID: 1609277828293129694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_10"
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 676
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426850778f1656810800000000000000
+      internalID: 1757918949334681124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_11"
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 651
+        width: 53
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebaa4ec4b218a1680800000000000000
+      internalID: -8783566100259099970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_12"
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 661
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f5053fc6c0c8000800000000000000
+      internalID: 39420158817623882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_13"
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 663
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc019aea87e23d30800000000000000
+      internalID: 4409841568976014543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_14"
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 646
+        width: 71
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767607bc3c0796240800000000000000
+      internalID: 4785480065291937639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_15"
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 649
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a6c5d7861f0c120800000000000000
+      internalID: 2432209229862169135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_16"
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 663
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1669ab80144b3a0800000000000000
+      internalID: -6650619243973418508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_17"
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 657
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdf9b07c4a619ce0800000000000000
+      internalID: -1400221132594217546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_18"
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 657
+        width: 38
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e455a01a3b0e1710800000000000000
+      internalID: 1665781256188941544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_19"
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 677
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ded57a5c67582d40800000000000000
+      internalID: 5559789862874635989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_20"
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 663
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e712acc095ce190800000000000000
+      internalID: -7931866932240613827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_21"
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 665
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64effb12605d7380800000000000000
+      internalID: -8971926500345387924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_22"
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 638
+        width: 110
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315289668a8167ba0800000000000000
+      internalID: -6091654334417197805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_23"
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 673
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a0aa9b616745d40800000000000000
+      internalID: 5572208478940432940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_24"
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 649
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b72a084163fcd90800000000000000
+      internalID: -7075377027890382001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_25"
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 644
+        width: 32
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5257ba2d382a5f250800000000000000
+      internalID: 5977862767463068965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_26"
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 659
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c387f46a594c845f0800000000000000
+      internalID: -772151189074642884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_27"
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 653
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc95132e775093d0800000000000000
+      internalID: -3201963135794307846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_28"
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 671
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f920ba8ba794fd0800000000000000
+      internalID: -2357217996390097039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_29"
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 659
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7c6fba4d43ed210800000000000000
+      internalID: 1359582225535256558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_30"
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 676
+        width: 55
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c486bf7752760500800000000000000
+      internalID: 362102540180292807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_31"
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 662
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df218fe2a5d0ada0800000000000000
+      internalID: -5935509413094674479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_32"
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 659
+        width: 63
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4e44455c2f7de50800000000000000
+      internalID: 6834197888894297293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_33"
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 677
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9ff25ae52ea0220800000000000000
+      internalID: 2453021843182844337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_34"
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 657
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d41a9fe6667d790800000000000000
+      internalID: -7505417627169108721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_35"
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 661
+        width: 48
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5e6d894fa812740800000000000000
+      internalID: 5125530634065208739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_36"
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 657
+        width: 83
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1fc5fd1e9e12550800000000000000
+      internalID: 6134441323779649974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_37"
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 675
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633e170bae0a10fb0800000000000000
+      internalID: -4683285207645560010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_38"
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 661
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30188805de63754c0800000000000000
+      internalID: -4298906926415576829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_39"
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 659
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4904123f91b2a9900800000000000000
+      internalID: 691912883208011924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_40"
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 649
+        width: 47
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4385fab8836dff4f0800000000000000
+      internalID: -792679471043880908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_41"
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 667
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2fbf69b96e6eee0800000000000000
+      internalID: -1232043892111838497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_42"
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 642
+        width: 74
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49566269362f88e0800000000000000
+      internalID: -1689089307334780595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_43"
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 637
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59fcef93403f86890800000000000000
+      internalID: -7464449182888177771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_44"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 27
+        width: 2135
+        height: 613
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbafa204e4ecd2d10800000000000000
+      internalID: 2102563436531219135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_45"
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 636
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fdc99daad73cd730800000000000000
+      internalID: 4025153579317317112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_46"
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 638
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f70a4d1248c32bc0800000000000000
+      internalID: -3808980673540519952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_47"
+      rect:
+        serializedVersion: 2
+        x: 2005
+        y: 632
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e208476066f942640800000000000000
+      internalID: 5054339942360317998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_48"
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 461
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bacf662e12cadf980800000000000000
+      internalID: -8503451259873330005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_49"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 441
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cdb435cd7a0c0660800000000000000
+      internalID: 7353263826884935105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_50"
+      rect:
+        serializedVersion: 2
+        x: 2114
+        y: 275
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26fe337624beb6ca0800000000000000
+      internalID: -6022461406246080670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_51"
+      rect:
+        serializedVersion: 2
+        x: 2134
+        y: 200
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9ad642441945580800000000000000
+      internalID: -8839280446766470687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_52"
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 79
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e00df3fb86631a40800000000000000
+      internalID: 5337722734644101351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_53"
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 95
+        width: 1628
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a661706dab40ef80800000000000000
+      internalID: -8079374523483199840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_54"
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 79
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e309e5b06a6b43b00800000000000000
+      internalID: 807471057477734462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_55"
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 63
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92949daf721cde210800000000000000
+      internalID: 1363958639619557673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_56"
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 45
+        width: 63
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b37cab3aabc329f0800000000000000
+      internalID: -494327602074586190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_57"
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 31
+        width: 83
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6553ce53437d2ab40800000000000000
+      internalID: 5450155118314665302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_58"
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 50
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746f33101ab2fbf20800000000000000
+      internalID: 3440516610844259911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_59"
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 33
+        width: 84
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339cacd6ef20b9100800000000000000
+      internalID: 115689507215034675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_60"
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 50
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8986a3717fa2425b0800000000000000
+      internalID: -5394139212948019048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_61"
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cef8c455a0adcb50800000000000000
+      internalID: 6615120059629633219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_62"
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 41
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a756f4a53e379690800000000000000
+      internalID: -7595533846415255644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_63"
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 55
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258409c35b62f5ec0800000000000000
+      internalID: -3576097019261859758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_64"
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 33
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e01480602bf8570800000000000000
+      internalID: 8471185163085221388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_65"
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 25
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a0d76c9184f0ba0800000000000000
+      internalID: -6120594093031749117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_66"
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 42
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87c1ae564c90dc00800000000000000
+      internalID: 923409749660256138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_67"
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 45
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab592311990b0ae90800000000000000
+      internalID: -7016414047978220102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_68"
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 39
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaaaed0db486a6ec0800000000000000
+      internalID: -3572928679528977750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_69"
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 45
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386e34a96d302d260800000000000000
+      internalID: 7120758181072201347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_70"
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 41
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c601c980ea8a7290800000000000000
+      internalID: -7891842700024936764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_71"
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 33
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de88b240dff4fca00800000000000000
+      internalID: 778929208673667309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_72"
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 42
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef23b2c71e71dee0800000000000000
+      internalID: -1238069782034305046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_73"
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 33
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705cb8c7b3aece610800000000000000
+      internalID: 1651952704551634183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_74"
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 39
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45031dec2cccb6290800000000000000
+      internalID: -7895992384598495148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_75"
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 46
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5758689a9109a1b0800000000000000
+      internalID: -5644978894438639781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_76"
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 45
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402755ce016ed0db0800000000000000
+      internalID: -4823946665485045244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_77"
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 43
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c74fc99e58a4e6c0800000000000000
+      internalID: -4114979035248900157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_78"
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 49
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fcf05bc8c51b070800000000000000
+      internalID: 8120373362528603924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_79"
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 47
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381d6b875e8ae3440800000000000000
+      internalID: 4917553546661384579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_80"
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 43
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1049a2f94e729fd60800000000000000
+      internalID: 7924408882211492865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_81"
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 33
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c540e851a1987730800000000000000
+      internalID: 3997104791458170312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_82"
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 33
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0e6bb198791aea0800000000000000
+      internalID: -5863238624728391496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_83"
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3009c80b496a180800000000000000
+      internalID: -9104426110689475606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_84"
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 33
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2bde7f0de13a290800000000000000
+      internalID: -7880421040106655054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_85"
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 31
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8826011c660974500800000000000000
+      internalID: 380431464536236680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_86"
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 35
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363cc639bc59ba870800000000000000
+      internalID: 8695208207153152867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_87"
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 33
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c731453eb5ad4430800000000000000
+      internalID: 3768850699534809033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o Pixelado Dourado em Fundo Transparente_88"
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c978ce0e4250ae4c0800000000000000
+      internalID: -4257584841774823524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_0": 7722532767849205068
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_1": -7439402391851192495
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_10": 1757918949334681124
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_11": -8783566100259099970
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_12": 39420158817623882
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_13": 4409841568976014543
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_14": 4785480065291937639
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_15": 2432209229862169135
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_16": -6650619243973418508
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_17": -1400221132594217546
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_18": 1665781256188941544
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_19": 5559789862874635989
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_2": 570827230009536346
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_20": -7931866932240613827
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_21": -8971926500345387924
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_22": -6091654334417197805
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_23": 5572208478940432940
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_24": -7075377027890382001
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_25": 5977862767463068965
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_26": -772151189074642884
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_27": -3201963135794307846
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_28": -2357217996390097039
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_29": 1359582225535256558
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_3": 616641002708128678
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_30": 362102540180292807
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_31": -5935509413094674479
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_32": 6834197888894297293
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_33": 2453021843182844337
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_34": -7505417627169108721
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_35": 5125530634065208739
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_36": 6134441323779649974
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_37": -4683285207645560010
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_38": -4298906926415576829
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_39": 691912883208011924
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_4": -3927915368245481388
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_40": -792679471043880908
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_41": -1232043892111838497
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_42": -1689089307334780595
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_43": -7464449182888177771
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_44": 2102563436531219135
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_45": 4025153579317317112
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_46": -3808980673540519952
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_47": 5054339942360317998
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_48": -8503451259873330005
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_49": 7353263826884935105
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_5": 7924834574577835855
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_50": -6022461406246080670
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_51": -8839280446766470687
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_52": 5337722734644101351
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_53": -8079374523483199840
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_54": 807471057477734462
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_55": 1363958639619557673
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_56": -494327602074586190
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_57": 5450155118314665302
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_58": 3440516610844259911
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_59": 115689507215034675
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_6": -4300538885939358121
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_60": -5394139212948019048
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_61": 6615120059629633219
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_62": -7595533846415255644
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_63": -3576097019261859758
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_64": 8471185163085221388
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_65": -6120594093031749117
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_66": 923409749660256138
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_67": -7016414047978220102
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_68": -3572928679528977750
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_69": 7120758181072201347
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_7": -8883511308487446024
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_70": -7891842700024936764
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_71": 778929208673667309
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_72": -1238069782034305046
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_73": 1651952704551634183
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_74": -7895992384598495148
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_75": -5644978894438639781
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_76": -4823946665485045244
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_77": -4114979035248900157
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_78": 8120373362528603924
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_79": 4917553546661384579
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_8": 7472847210572752487
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_80": 7924408882211492865
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_81": 3997104791458170312
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_82": -5863238624728391496
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_83": -9104426110689475606
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_84": -7880421040106655054
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_85": 380431464536236680
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_86": 8695208207153152867
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_87": 3768850699534809033
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_88": -4257584841774823524
+      "Bot\xE3o Pixelado Dourado em Fundo Transparente_9": 1609277828293129694
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
