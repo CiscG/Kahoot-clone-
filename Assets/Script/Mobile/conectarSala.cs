@@ -1,42 +1,233 @@
+
+using TMPro;
 using UnityEngine;
-using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 
 public class conectarSala : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    public GameObject codigoSala, nomeJogador, mensagemErro;
-    void Start()
-    {
-        codigoSala = GameObject.FindWithTag("codigoSala");
-        nomeJogador = GameObject.FindWithTag("nomeJogador");
-        mensagemErro = GameObject.FindWithTag("mensagem");
+    [Header("Painéis")]
+    public GameObject codigoSala;
+    public GameObject nomeJogador;
+    public GameObject mensagemErro;
 
-        codigoSala.SetActive(true);
-        nomeJogador.SetActive(false);
-        mensagemErro.SetActive(false);
+    [Header("Campos de entrada")]
+    public TMP_InputField campoCodigo;
+    public TMP_InputField campoNome;
+
+    [Header("Mensagens")]
+    public TMP_Text textoMensagem;
+
+    [Header("Configuração")]
+    [SerializeField]
+    private string nomeCenaQuiz = "Cena2Android";
+
+    private GameManager gameManager;
+
+    // --------------------------------------------------
+    // INICIALIZAÇÃO
+    // --------------------------------------------------
+
+    private void Start()
+    {
+        // Busca os objetos pelas referências ou tags.
+        if (codigoSala == null){
+            codigoSala = GameObject.FindWithTag("codigoSala");
+        }
+
+        if (nomeJogador == null){
+            nomeJogador = GameObject.FindWithTag("nomeJogador");
+        }
+
+        if (mensagemErro == null){
+            mensagemErro = GameObject.FindWithTag("mensagem");
+        }
+
+        if (campoCodigo == null){
+            campoCodigo = codigoSala.GetComponentInChildren<TMP_InputField>();
+        }
+
+        if (campoNome == null){
+            campoNome = nomeJogador.GetComponentInChildren<TMP_InputField>();
+        }
+
+        if (textoMensagem == null){
+            textoMensagem = mensagemErro.GetComponentInChildren<TMP_Text>();
+        }
+
+
+        // Obtém o GameManager persistente.
+        gameManager = GameManager.Instance;
+
+        if (gameManager == null)
+        {
+            Debug.LogError(
+                "GameManager não encontrado."
+            );
+
+            return;
+        }
+
+        // Inscreve nos eventos.
+        gameManager.SalaDisponivel += OnSalaDisponivel;
+        gameManager.ErroConexao += MostrarErro;
+        gameManager.EntradaConfirmada += OnEntradaConfirmada;
+        gameManager.PerguntaRecebida += OnPerguntaRecebida;
+
+        // Estado inicial da interface.
+        codigoSala?.SetActive(true);
+        nomeJogador?.SetActive(false);
+        mensagemErro?.SetActive(false);
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
-
+    // --------------------------------------------------
+    // VERIFICAR CÓDIGO DA SALA
+    // --------------------------------------------------
 
     public void ConectarSala()
     {
-       
-        codigoSala.SetActive(false);
-        nomeJogador.SetActive(true);
-        
-    }
-    public void TesteVolta()
-    {
+        if (campoCodigo == null)
+        {
+            MostrarErro("Campo de código não configurado.");
+            return;
+        }
 
-        SceneManager.LoadScene("Cena2Android", LoadSceneMode.Single);
-        codigoSala.SetActive(true);
-        nomeJogador.SetActive(false);
-        
+        string pin = campoCodigo.text.Trim();
+
+        if (string.IsNullOrWhiteSpace(pin))
+        {
+            MostrarErro("Informe o código da sala.");
+            return;
+        }
+
+        MostrarMensagem("Verificando sala...");
+
+        gameManager.VerificarSala(pin);
+    }
+
+    // --------------------------------------------------
+    // SALA DISPONÍVEL
+    // --------------------------------------------------
+
+    private void OnSalaDisponivel(string quizTitle)
+    {
+        Debug.Log(
+            "Sala encontrada: " + quizTitle
+        );
+
+        codigoSala?.SetActive(false);
+        nomeJogador?.SetActive(true);
+        mensagemErro?.SetActive(false);
+    }
+
+    // --------------------------------------------------
+    // ENTRAR NA SALA COM O NOME
+    // --------------------------------------------------
+
+    public void EntrarNaSala()
+    {
+        if (campoNome == null)
+        {
+            MostrarErro("Campo de nome não configurado.");
+            return;
+        }
+
+        string nome = campoNome.text.Trim();
+
+        if (string.IsNullOrWhiteSpace(nome))
+        {
+            MostrarErro("Informe seu nome.");
+            return;
+        }
+
+        MostrarMensagem("Conectando à sala...");
+
+        gameManager.EntrarNaSala(nome);
+    }
+
+    // --------------------------------------------------
+    // ENTRADA CONFIRMADA PELO SERVIDOR
+    // --------------------------------------------------
+
+    private void OnEntradaConfirmada()
+    {
+        Debug.Log(
+            "Entrada confirmada. Aguardando partida."
+        );
+
+        codigoSala?.SetActive(false);
+        nomeJogador?.SetActive(false);
+
+        MostrarMensagem(
+            "Aguardando o início da partida..."
+        );
+    }
+
+    // --------------------------------------------------
+    // PERGUNTA RECEBIDA
+    // --------------------------------------------------
+
+    private void OnPerguntaRecebida(
+        QuizWebSocketClient.QuestionPayload question)
+    {
+        Debug.Log(
+            "Partida iniciada. Abrindo tela do quiz."
+        );
+
+        // Os dados já foram armazenados no GameManager.
+        SceneManager.LoadScene(nomeCenaQuiz);
+    }
+
+    // --------------------------------------------------
+    // MOSTRAR ERRO
+    // --------------------------------------------------
+
+    private void MostrarErro(string mensagem)
+    {
+        Debug.LogWarning(mensagem);
+
+        if (mensagemErro != null)
+            mensagemErro.SetActive(true);
+
+        if (textoMensagem != null)
+            textoMensagem.text = mensagem;
+    }
+
+    // --------------------------------------------------
+    // MOSTRAR MENSAGEM
+    // --------------------------------------------------
+
+    private void MostrarMensagem(string mensagem)
+    {
+        if (mensagemErro != null)
+            mensagemErro.SetActive(true);
+
+        if (textoMensagem != null)
+            textoMensagem.text = mensagem;
+    }
+
+    // --------------------------------------------------
+    // VOLTAR PARA O CÓDIGO
+    // --------------------------------------------------
+
+    public void VoltarCodigo()
+    {
+        codigoSala?.SetActive(true);
+        nomeJogador?.SetActive(false);
+        mensagemErro?.SetActive(false);
+    }
+
+    // --------------------------------------------------
+    // ENCERRAMENTO
+    // --------------------------------------------------
+
+    private void OnDestroy()
+    {
+        if (gameManager == null)
+            return;
+
+        gameManager.SalaDisponivel -= OnSalaDisponivel;
+        gameManager.ErroConexao -= MostrarErro;
+        gameManager.EntradaConfirmada -= OnEntradaConfirmada;
+        gameManager.PerguntaRecebida -= OnPerguntaRecebida;
     }
 }

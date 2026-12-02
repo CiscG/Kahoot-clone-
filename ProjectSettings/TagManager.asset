@@ -7,6 +7,24 @@ TagManager:
   - codigoSala
   - nomeJogador
   - mensagem
+  - Quiz
+  - VF
+  - TImer
+  - Pergunta
+  - Pontos
+  - Nome
+  - HudTImer
+  - InputCodigo
+  - InputNome
+  - salaEspera
+  - A
+  - B
+  - C
+  - D
+  - V
+  - F
+  - Acerto
+  - Erro
   layers:
   - Default
   - TransparentFX

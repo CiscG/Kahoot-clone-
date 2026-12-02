@@ -9,10 +9,10 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
-    path: Assets/Scenes/TelaCodigoAndroid.unity
+    path: Assets/Scenes/Mobile/TelaCodigoAndroid.unity
     guid: c2159d1add4b30a36ba581631ff8b24b
   - enabled: 1
-    path: Assets/Scenes/Cena2Android.unity
+    path: Assets/Scenes/Mobile/Cena2Android.unity
     guid: 9634c3c7a8328c579b663d116d87abe7
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

@@ -363,7 +363,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &96547669
 Transform:
   m_ObjectHideFlags: 0
@@ -528,7 +528,7 @@ GameObject:
   - component: {fileID: 309437661}
   m_Layer: 5
   m_Name: InputField (TMP) (1)
-  m_TagString: Untagged
+  m_TagString: InputNome
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -706,7 +706,7 @@ GameObject:
   - component: {fileID: 399335098}
   m_Layer: 5
   m_Name: InputField (TMP)
-  m_TagString: Untagged
+  m_TagString: InputCodigo
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1149,7 +1149,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &732058961
 Transform:
   m_ObjectHideFlags: 0
@@ -1233,8 +1233,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281808878
-  m_fontColor: {r: 0.9339623, g: 0.21586865, b: 0.21586865, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1561,9 +1561,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0dd42f55435a6a1ea91f3ce488b4dfd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::conectarSala
-  codigoSala: {fileID: 732058960}
-  nomeJogador: {fileID: 96547668}
+  codigoSala: {fileID: 0}
+  nomeJogador: {fileID: 0}
   mensagemErro: {fileID: 0}
+  campoCodigo: {fileID: 0}
+  campoNome: {fileID: 0}
+  textoMensagem: {fileID: 0}
+  nomeCenaQuiz: Cena2Android
 --- !u!1 &1514886482
 GameObject:
   m_ObjectHideFlags: 0
@@ -1649,7 +1653,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1254838637}
         m_TargetAssemblyTypeName: conectarSala, Assembly-CSharp
-        m_MethodName: TesteVolta
+        m_MethodName: EntrarNaSala
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2016,6 +2020,59 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1911389001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1911389003}
+  - component: {fileID: 1911389002}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: GameController
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1911389002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1911389001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05aee64404255fd3baadfebfa3e30ecb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  nomeJogador: 
+  codigoSala: 
+  playerId: 
+  pontos: 0
+  timerSegundos: 0
+  perguntaAtual: 0
+  perguntasTotais: 0
+  perguntaAtualString: 
+  respostaCorreta: 32
+--- !u!4 &1911389003
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1911389001}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 540, y: 1890, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2569,3 +2626,4 @@ SceneRoots:
   - {fileID: 1568546642}
   - {fileID: 1254838636}
   - {fileID: 1838183302}
+  - {fileID: 1911389003}
