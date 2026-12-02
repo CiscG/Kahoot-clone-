@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 0d25d921a99389b7cb2bb9a704a36429
+guid: e95e24499a5a2449a9f97e958d7109a4
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5937882371892554410
-    second: resposta_C_amarelo_0
+      213: -577475569920031211
+    second: resposta_amarelo_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,7 +115,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: resposta_C_amarelo_0
+      name: resposta_amarelo_0
       rect:
         serializedVersion: 2
         x: 11
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: aaaa5b69e88976250800000000000000
-      internalID: 5937882371892554410
+      spriteID: 516437c57056cf7f0800000000000000
+      internalID: -577475569920031211
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      resposta_C_amarelo_0: 5937882371892554410
+      resposta_amarelo_0: -577475569920031211
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
