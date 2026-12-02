@@ -33,6 +33,14 @@ public class PainelQuestionariosController : MonoBehaviour
 
     private void Start()
     {
+        if(painelQuestionarios ==null){
+            painelQuestionarios = GameObject.FindWithTag("Questionarios");
+        }
+
+        if(painelCodigoSala == null){
+            painelCodigoSala = GameObject.FindWithTag("codigoSala");
+        }
+        
         painelQuestionarios.SetActive(false);
 
         botaoBuscarQuestionarios.onClick.AddListener(
