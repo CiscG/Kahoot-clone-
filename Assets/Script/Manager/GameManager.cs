@@ -1,6 +1,5 @@
 
 using System;
-using System.Threading.Tasks;
 using UnityEngine;
 
 public class GameManager : MonoBehaviour
@@ -11,6 +10,10 @@ public class GameManager : MonoBehaviour
     [SerializeField] private string nomeJogador;
     [SerializeField] private string codigoSala;
     [SerializeField] private string playerId;
+
+    [Header("Questionário selecionado")]
+    [SerializeField] private int questionarioSelecionadoId;
+    [SerializeField] private string questionarioSelecionadoTitulo;
 
     [Header("Dados da partida")]
     [SerializeField] private int pontos = 0;
@@ -24,16 +27,19 @@ public class GameManager : MonoBehaviour
 
     private QuizWebSocketClient client;
 
-    // Dados completos da pergunta atual
+    // ==================================================
+    // DADOS COMPLETOS DA PERGUNTA ATUAL
+    // ==================================================
+
     public QuizWebSocketClient.QuestionPayload PerguntaAtualDados
     {
         get;
         private set;
     }
 
-    // --------------------------------------------------
+    // ==================================================
     // EVENTOS
-    // --------------------------------------------------
+    // ==================================================
 
     public event Action<string> SalaDisponivel;
     public event Action<string> ErroConexao;
@@ -42,9 +48,9 @@ public class GameManager : MonoBehaviour
     public event Action<QuizWebSocketClient.QuestionPayload>
         PerguntaRecebida;
 
-    // --------------------------------------------------
+    // ==================================================
     // PROPRIEDADES
-    // --------------------------------------------------
+    // ==================================================
 
     public int PerguntaAtual
     {
@@ -100,9 +106,66 @@ public class GameManager : MonoBehaviour
         set => respostaCorreta = value;
     }
 
-    // --------------------------------------------------
+    // ==================================================
+    // QUESTIONÁRIO SELECIONADO
+    // ==================================================
+
+    public int QuestionarioSelecionadoId
+    {
+        get => questionarioSelecionadoId;
+        private set => questionarioSelecionadoId = value;
+    }
+
+    public string QuestionarioSelecionadoTitulo
+    {
+        get => questionarioSelecionadoTitulo;
+        private set => questionarioSelecionadoTitulo = value;
+    }
+
+    public bool TemQuestionarioSelecionado =>
+        questionarioSelecionadoId > 0;
+
+    public void SelecionarQuestionario(int id, string titulo)
+    {
+        if (id <= 0)
+        {
+            Debug.LogWarning(
+                "Não foi possível selecionar: ID inválido."
+            );
+
+            return;
+        }
+
+        if (string.IsNullOrWhiteSpace(titulo))
+        {
+            Debug.LogWarning(
+                "Não foi possível selecionar: título vazio."
+            );
+
+            return;
+        }
+
+        questionarioSelecionadoId = id;
+        questionarioSelecionadoTitulo = titulo.Trim();
+
+        Debug.Log(
+            "Questionário selecionado: " +
+            questionarioSelecionadoTitulo +
+            " | ID: " + questionarioSelecionadoId
+        );
+    }
+
+    public void LimparQuestionarioSelecionado()
+    {
+        questionarioSelecionadoId = 0;
+        questionarioSelecionadoTitulo = "";
+
+        Debug.Log("Questionário selecionado foi removido.");
+    }
+
+    // ==================================================
     // INICIALIZAÇÃO
-    // --------------------------------------------------
+    // ==================================================
 
     private void Awake()
     {
@@ -133,9 +196,9 @@ public class GameManager : MonoBehaviour
         Debug.Log("GameManager inicializado.");
     }
 
-    // --------------------------------------------------
+    // ==================================================
     // VERIFICAR SALA
-    // --------------------------------------------------
+    // ==================================================
 
     public async void VerificarSala(string pin)
     {
@@ -153,9 +216,9 @@ public class GameManager : MonoBehaviour
         await client.VerificarSala(codigoSala);
     }
 
-    // --------------------------------------------------
+    // ==================================================
     // ENTRAR NA SALA
-    // --------------------------------------------------
+    // ==================================================
 
     public async void EntrarNaSala(string nome)
     {
@@ -185,9 +248,9 @@ public class GameManager : MonoBehaviour
         );
     }
 
-    // --------------------------------------------------
+    // ==================================================
     // RESPOSTA DO SERVIDOR: SALA DISPONÍVEL
-    // --------------------------------------------------
+    // ==================================================
 
     private void HandleRoomAvailable(string quizTitle)
     {
@@ -198,9 +261,9 @@ public class GameManager : MonoBehaviour
         SalaDisponivel?.Invoke(quizTitle);
     }
 
-    // --------------------------------------------------
+    // ==================================================
     // RESPOSTA DO SERVIDOR: SALA INDISPONÍVEL
-    // --------------------------------------------------
+    // ==================================================
 
     private void HandleRoomUnavailable(string message)
     {
@@ -211,9 +274,9 @@ public class GameManager : MonoBehaviour
         ErroConexao?.Invoke(message);
     }
 
-    // --------------------------------------------------
+    // ==================================================
     // RESPOSTA DO SERVIDOR: JOGADOR ENTROU
-    // --------------------------------------------------
+    // ==================================================
 
     private void HandleRoomJoined(string receivedPlayerId)
     {
@@ -226,9 +289,9 @@ public class GameManager : MonoBehaviour
         EntradaConfirmada?.Invoke();
     }
 
-    // --------------------------------------------------
+    // ==================================================
     // ERROS DE CONEXÃO
-    // --------------------------------------------------
+    // ==================================================
 
     private void HandleConnectionError(string message)
     {
@@ -239,9 +302,9 @@ public class GameManager : MonoBehaviour
         ErroConexao?.Invoke(message);
     }
 
-    // --------------------------------------------------
+    // ==================================================
     // RECEBER PERGUNTA
-    // --------------------------------------------------
+    // ==================================================
 
     private void HandleQuestionReceived(
         QuizWebSocketClient.QuestionPayload question)
@@ -270,13 +333,12 @@ public class GameManager : MonoBehaviour
             "Tipo: " + question.Tipo
         );
 
-        // A tela de conexão será notificada.
         PerguntaRecebida?.Invoke(question);
     }
 
-    // --------------------------------------------------
+    // ==================================================
     // LIMPAR DADOS DA PERGUNTA
-    // --------------------------------------------------
+    // ==================================================
 
     public void LimparPerguntaAtual()
     {
@@ -287,9 +349,30 @@ public class GameManager : MonoBehaviour
         respostaCorreta = ' ';
     }
 
-    // --------------------------------------------------
+    // ==================================================
+    // REINICIAR DADOS DA PARTIDA
+    // ==================================================
+
+    public void LimparDadosPartida()
+    {
+        pontos = 0;
+        timerSegundos = 0;
+        perguntaAtual = 0;
+        perguntasTotais = 0;
+
+        perguntaAtualString = "";
+        respostaCorreta = ' ';
+
+        PerguntaAtualDados = null;
+
+        playerId = "";
+
+        Debug.Log("Dados da partida reiniciados.");
+    }
+
+    // ==================================================
     // ENCERRAMENTO
-    // --------------------------------------------------
+    // ==================================================
 
     private void OnDestroy()
     {
