@@ -40,6 +40,7 @@ public class conectarSala : MonoBehaviour
 
         if (mensagemErro == null){
             mensagemErro = GameObject.FindWithTag("mensagem");
+            textoMensagem = mensagemErro.GetComponentInChildren<TMP_Text>();
         }
 
         if (campoCodigo == null){

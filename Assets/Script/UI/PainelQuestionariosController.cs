@@ -23,26 +23,79 @@ public class PainelQuestionariosController : MonoBehaviour
     [SerializeField] private Button botaoBuscarQuestionarios;
     [SerializeField] private Button botaoAtualizar;
     [SerializeField] private Button botaoSelecionar;
+    [SerializeField] private Button botaoVoltar;
 
     private Quiz[] todosQuestionarios;
+
     private readonly List<Quiz> questionariosFiltrados =
         new List<Quiz>();
 
     private Quiz questionarioAtual;
+
     private bool carregando;
 
     private void Start()
     {
-        if(painelQuestionarios ==null){
+        if(painelQuestionarios == null)
+        {
             painelQuestionarios = GameObject.FindWithTag("Questionarios");
         }
-
-        if(painelCodigoSala == null){
+        if (painelCodigoSala == null)
+        {
             painelCodigoSala = GameObject.FindWithTag("codigoSala");
         }
-        
+        if (apiClient == null)
+        {
+            apiClient = FindAnyObjectByType<QuizApiClient>();
+        }
+        if (campoBusca == null)
+        {
+            campoBusca = GameObject.FindWithTag("InputBusca").GetComponent<TMP_InputField>();
+        }
+
+        if (listaQuestionarios == null)
+        {
+            listaQuestionarios = GameObject.FindWithTag("DropBusca").GetComponent<TMP_Dropdown>();
+        }
+
+        if (textoTitulo == null)
+        {
+            textoTitulo = GameObject.FindWithTag("TituloQuest").GetComponent<TMP_Text>();
+        }
+
+        if (textoDescricao == null)
+        {
+            textoDescricao = GameObject.FindWithTag("DescQuest").GetComponent<TMP_Text>();
+        }
+
+        if (botaoBuscarQuestionarios == null)
+        {
+            botaoBuscarQuestionarios = GameObject.FindWithTag("BttnTelaQuest").GetComponent<Button>();
+        }
+
+        if (botaoAtualizar == null)
+        {
+            botaoAtualizar = GameObject.FindWithTag("BttnAtt").GetComponent<Button>();
+        }
+
+        if (botaoSelecionar == null)
+        {
+            botaoSelecionar = GameObject.FindWithTag("BttnEscolha").GetComponent<Button>();
+        }
+
+        if (botaoVoltar == null)
+        {
+            botaoVoltar = GameObject.FindWithTag("BttnVoltarCodigo").GetComponent<Button>();
+        }
+
+
+        // Verifica referências essenciais
+        if (!ValidarReferencias())
+            return;
+
         painelQuestionarios.SetActive(false);
 
+        // Eventos dos botões
         botaoBuscarQuestionarios.onClick.AddListener(
             AbrirPainel
         );
@@ -55,6 +108,11 @@ public class PainelQuestionariosController : MonoBehaviour
             ConfirmarSelecao
         );
 
+        botaoVoltar.onClick.AddListener(
+            VoltarParaConexao
+        );
+
+        // Eventos dos campos
         campoBusca.onValueChanged.AddListener(
             FiltrarQuestionarios
         );
@@ -63,10 +121,38 @@ public class PainelQuestionariosController : MonoBehaviour
             SelecionarItem
         );
 
-        textoTitulo.text = "Nenhum questionário selecionado";
-        textoDescricao.text = "Escolha um questionário na lista.";
+        textoTitulo.text =
+            "Nenhum questionário selecionado";
+
+        textoDescricao.text =
+            "Escolha um questionário na lista.";
 
         AtualizarBotaoSelecionar();
+    }
+
+    private bool ValidarReferencias()
+    {
+        if (painelQuestionarios == null ||
+            painelCodigoSala == null ||
+            apiClient == null ||
+            campoBusca == null ||
+            listaQuestionarios == null ||
+            textoTitulo == null ||
+            textoDescricao == null ||
+            botaoBuscarQuestionarios == null ||
+            botaoAtualizar == null ||
+            botaoSelecionar == null ||
+            botaoVoltar == null)
+        {
+            Debug.LogError(
+                "PainelQuestionariosController: " +
+                "Existem referências não atribuídas no Inspector."
+            );
+
+            return false;
+        }
+
+        return true;
     }
 
     private void OnDestroy()
@@ -86,6 +172,11 @@ public class PainelQuestionariosController : MonoBehaviour
                 ConfirmarSelecao
             );
 
+        if (botaoVoltar != null)
+            botaoVoltar.onClick.RemoveListener(
+                VoltarParaConexao
+            );
+
         if (campoBusca != null)
             campoBusca.onValueChanged.RemoveListener(
                 FiltrarQuestionarios
@@ -97,10 +188,7 @@ public class PainelQuestionariosController : MonoBehaviour
             );
     }
 
-    // =====================================================
-    // ABRIR PAINEL
-    // =====================================================
-
+    // Abre o painel de questionários
     public void AbrirPainel()
     {
         painelCodigoSala.SetActive(false);
@@ -109,36 +197,55 @@ public class PainelQuestionariosController : MonoBehaviour
         CarregarQuestionarios();
     }
 
-    // =====================================================
-    // CARREGAR QUESTIONÁRIOS - GET
-    // =====================================================
+    // Volta para a tela de código da sala
+    public void VoltarParaConexao()
+    {
+        painelQuestionarios.SetActive(false);
+        painelCodigoSala.SetActive(true);
+    }
 
+    // Busca os questionários na API
     public void CarregarQuestionarios()
     {
         if (carregando)
             return;
+
+        if (apiClient == null)
+        {
+            textoTitulo.text = "Erro";
+            textoDescricao.text =
+                "Cliente da API não encontrado.";
+
+            return;
+        }
 
         carregando = true;
 
         botaoAtualizar.interactable = false;
         botaoSelecionar.interactable = false;
 
-        textoTitulo.text = "Carregando questionários...";
+        textoTitulo.text =
+            "Carregando questionários...";
+
         textoDescricao.text = "";
 
         apiClient.GetQuizzes(
             resultado =>
             {
-                todosQuestionarios = resultado;
+                todosQuestionarios =
+                    resultado ?? new Quiz[0];
 
                 carregando = false;
+
                 botaoAtualizar.interactable = true;
 
                 FiltrarQuestionarios(campoBusca.text);
 
-                if (resultado.Length == 0)
+                if (todosQuestionarios.Length == 0)
                 {
-                    textoTitulo.text = "Nenhum questionário encontrado.";
+                    textoTitulo.text =
+                        "Nenhum questionário encontrado.";
+
                     textoDescricao.text =
                         "Verifique se existem questionários cadastrados.";
                 }
@@ -149,7 +256,17 @@ public class PainelQuestionariosController : MonoBehaviour
 
                 botaoAtualizar.interactable = true;
 
-                textoTitulo.text = "Erro ao carregar questionários";
+                todosQuestionarios = new Quiz[0];
+
+                questionariosFiltrados.Clear();
+
+                listaQuestionarios.ClearOptions();
+
+                questionarioAtual = null;
+
+                textoTitulo.text =
+                    "Erro ao carregar questionários";
+
                 textoDescricao.text = erro;
 
                 AtualizarBotaoSelecionar();
@@ -157,10 +274,7 @@ public class PainelQuestionariosController : MonoBehaviour
         );
     }
 
-    // =====================================================
-    // FILTRAR QUESTIONÁRIOS
-    // =====================================================
-
+    // Filtra os questionários pelo título
     private void FiltrarQuestionarios(string filtro)
     {
         if (todosQuestionarios == null)
@@ -168,7 +282,8 @@ public class PainelQuestionariosController : MonoBehaviour
 
         questionariosFiltrados.Clear();
 
-        string pesquisa = filtro.Trim().ToLowerInvariant();
+        string pesquisa =
+            (filtro ?? "").Trim().ToLowerInvariant();
 
         foreach (Quiz quiz in todosQuestionarios)
         {
@@ -178,7 +293,9 @@ public class PainelQuestionariosController : MonoBehaviour
             string titulo = quiz.title ?? "";
 
             if (titulo.ToLowerInvariant().Contains(pesquisa))
+            {
                 questionariosFiltrados.Add(quiz);
+            }
         }
 
         listaQuestionarios.ClearOptions();
@@ -187,7 +304,11 @@ public class PainelQuestionariosController : MonoBehaviour
 
         foreach (Quiz quiz in questionariosFiltrados)
         {
-            opcoes.Add(quiz.title);
+            opcoes.Add(
+                string.IsNullOrWhiteSpace(quiz.title)
+                    ? "(Sem título)"
+                    : quiz.title
+            );
         }
 
         if (opcoes.Count == 0)
@@ -197,43 +318,50 @@ public class PainelQuestionariosController : MonoBehaviour
 
         listaQuestionarios.AddOptions(opcoes);
 
+        listaQuestionarios.SetValueWithoutNotify(0);
+
         questionarioAtual = null;
 
-        textoTitulo.text = "Selecione um questionário";
-        textoDescricao.text = questionariosFiltrados.Count +
+        textoTitulo.text =
+            "Selecione um questionário";
+
+        textoDescricao.text =
+            questionariosFiltrados.Count +
             " resultado(s) encontrado(s).";
 
         AtualizarBotaoSelecionar();
     }
 
-    // =====================================================
-    // SELECIONAR ITEM DO DROPDOWN
-    // =====================================================
-
+    // Atualiza os detalhes do questionário escolhido
     private void SelecionarItem(int index)
     {
         if (index < 0 ||
             index >= questionariosFiltrados.Count)
         {
             questionarioAtual = null;
+
             AtualizarBotaoSelecionar();
+
             return;
         }
 
-        questionarioAtual = questionariosFiltrados[index];
+        questionarioAtual =
+            questionariosFiltrados[index];
 
-        textoTitulo.text = questionarioAtual.title;
+        textoTitulo.text =
+            string.IsNullOrWhiteSpace(questionarioAtual.title)
+                ? "(Sem título)"
+                : questionarioAtual.title;
 
         textoDescricao.text =
-            questionarioAtual.description ?? "Sem descrição.";
+            string.IsNullOrWhiteSpace(questionarioAtual.description)
+                ? "Sem descrição."
+                : questionarioAtual.description;
 
         AtualizarBotaoSelecionar();
     }
 
-    // =====================================================
-    // CONFIRMAR ESCOLHA
-    // =====================================================
-
+    // Confirma a seleção do questionário
     private void ConfirmarSelecao()
     {
         if (questionarioAtual == null)
@@ -242,6 +370,7 @@ public class PainelQuestionariosController : MonoBehaviour
         if (GameManager.Instance == null)
         {
             textoTitulo.text = "Erro";
+
             textoDescricao.text =
                 "GameManager não encontrado.";
 
@@ -262,10 +391,7 @@ public class PainelQuestionariosController : MonoBehaviour
         painelCodigoSala.SetActive(true);
     }
 
-    // =====================================================
-    // BOTÃO SELECIONAR
-    // =====================================================
-
+    // Habilita ou desabilita o botão de seleção
     private void AtualizarBotaoSelecionar()
     {
         if (botaoSelecionar != null)

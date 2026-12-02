@@ -25,6 +25,16 @@ TagManager:
   - F
   - Acerto
   - Erro
+  - Questionarios
+  - InputBusca
+  - DropBusca
+  - TituloQuest
+  - DescQuest
+  - BttnEscolha
+  - BttnVoltarCodigo
+  - BttnTelaQuest
+  - BttnAtt
+  - Buscar
   layers:
   - Default
   - TransparentFX
