@@ -21,6 +21,9 @@ public class conectarSala : MonoBehaviour
     [SerializeField]
     private string nomeCenaQuiz = "Cena2Android";
 
+    [Header("Validação")]
+    [SerializeField] private FormValidator formValidator;
+
     private GameManager gameManager;
 
     // --------------------------------------------------
@@ -30,6 +33,7 @@ public class conectarSala : MonoBehaviour
     private void Start()
     {
         // Busca os objetos pelas referências ou tags.
+        
         if (codigoSala == null){
             codigoSala = GameObject.FindWithTag("codigoSala");
         }
@@ -126,24 +130,38 @@ public class conectarSala : MonoBehaviour
 
     public void EntrarNaSala()
     {
+        if (formValidator == null)
+        {
+            MostrarErro("Validador não configurado.");
+            return;
+        }
+
+        if (!formValidator.Validar(out string erro))
+        {
+            MostrarErro(erro);
+            return;
+        }
+
+        string nome = formValidator.Nome;
+
         if (campoNome == null)
         {
             MostrarErro("Campo de nome não configurado.");
             return;
         }
 
-        string nome = campoNome.text.Trim();
-
-        if (string.IsNullOrWhiteSpace(nome))
-        {
-            MostrarErro("Informe seu nome.");
-            return;
-        }
+        campoNome.text = nome;
 
         MostrarMensagem("Conectando à sala...");
 
+        if (!formValidator.Validar(out erro))
+        {
+            textoMensagem.text = erro;
+            return;
+        }
+
         gameManager.EntrarNaSala(nome);
-    }
+    }   
 
     // --------------------------------------------------
     // ENTRADA CONFIRMADA PELO SERVIDOR

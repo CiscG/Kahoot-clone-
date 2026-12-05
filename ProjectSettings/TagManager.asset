@@ -35,6 +35,11 @@ TagManager:
   - BttnTelaQuest
   - BttnAtt
   - Buscar
+  - InputIdade
+  - InputEmail
+  - InputInsti
+  - InputTItullo
+  - InputDesc
   layers:
   - Default
   - TransparentFX

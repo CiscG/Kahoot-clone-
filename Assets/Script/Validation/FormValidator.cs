@@ -5,22 +5,32 @@ using UnityEngine;
 
 public class FormValidator : MonoBehaviour
 {
-    [Header("Campos")]
-    [SerializeField] private TMP_InputField campoNome;
-    [SerializeField] private TMP_InputField campoIdade;
-    [SerializeField] private TMP_InputField campoEmail;
-    [SerializeField] private TMP_InputField campoInstituicao;
-    [SerializeField] private TMP_InputField campoCodigoSala;
+    [Header("Campos do formulário")]
+    [SerializeField] private TMP_InputField campoNome = GameObject.FindWithTag("InputNome").GetComponentInChildren<TMP_InputField>();
+    [SerializeField] private TMP_InputField campoIdade = GameObject.FindWithTag("InputIdade").GetComponentInChildren<TMP_InputField>();
+    [SerializeField] private TMP_InputField campoEmail = GameObject.FindWithTag("InputEmail").GetComponentInChildren<TMP_InputField>();
+    [SerializeField] private TMP_InputField campoInstituicao = GameObject.FindWithTag("InputInsti").GetComponentInChildren<TMP_InputField>();
+    [SerializeField] private TMP_InputField campoCodigoSala = GameObject.FindWithTag("InputCodigo").GetComponentInChildren<TMP_InputField>();
+
+    public string Nome => campoNome.text.Trim();
+    public string CodigoSala => campoCodigoSala.text.Trim();
 
     public bool Validar(out string mensagem)
     {
-        string nome = campoNome.text.Trim();
+        if (campoNome == null || campoIdade == null ||
+            campoEmail == null || campoInstituicao == null ||
+            campoCodigoSala == null)
+        {
+            mensagem = "Configure todos os campos no Inspector.";
+            return false;
+        }
+
+        string nome = Nome;
         string idadeTexto = campoIdade.text.Trim();
         string email = campoEmail.text.Trim();
         string instituicao = campoInstituicao.text.Trim();
-        string codigo = campoCodigoSala.text.Trim();
+        string codigo = CodigoSala;
 
-        // Obrigatoriedade
         if (string.IsNullOrWhiteSpace(nome) ||
             string.IsNullOrWhiteSpace(idadeTexto) ||
             string.IsNullOrWhiteSpace(email) ||
@@ -31,49 +41,38 @@ public class FormValidator : MonoBehaviour
             return false;
         }
 
-        // Nome
         if (nome.Length < 3 || nome.Length > 30)
         {
-            mensagem = "O nome deve ter entre 3 e 30 caracteres.";
+            mensagem = "Nome: informe entre 3 e 30 caracteres.";
             return false;
         }
 
-        // Idade
         if (!int.TryParse(idadeTexto, out int idade) ||
             idade < 12 || idade > 100)
         {
-            mensagem = "Informe uma idade entre 12 e 100 anos.";
+            mensagem = "Idade: informe um valor entre 12 e 100.";
             return false;
         }
 
-        // E-mail
-        if (!Regex.IsMatch(
-            email,
-            @"^[^@\s]+@[^@\s]+\.[^@\s]+$"))
+        if (!Regex.IsMatch(email, @"^[^@\s]+@[^@\s]+\.[^@\s]+$"))
         {
-            mensagem = "Informe um endereço de e-mail válido.";
+            mensagem = "Informe um e-mail válido.";
             return false;
         }
 
-        // Instituição
-        if (instituicao.Length < 2 ||
-            instituicao.Length > 60)
+        if (instituicao.Length < 2 || instituicao.Length > 60)
         {
-            mensagem = "A instituição deve ter entre 2 e 60 caracteres.";
+            mensagem = "Instituição: informe entre 2 e 60 caracteres.";
             return false;
         }
 
-        // PIN: cinco caracteres alfanuméricos.
         if (!Regex.IsMatch(codigo, @"^[A-Za-z0-9]{5}$"))
         {
-            mensagem = "O código da sala deve possuir 5 caracteres.";
+            mensagem = "O código deve possuir 5 caracteres alfanuméricos.";
             return false;
         }
 
         mensagem = "";
         return true;
     }
-
-    public string Nome => campoNome.text.Trim();
-    public string CodigoSala => campoCodigoSala.text.Trim();
 }
